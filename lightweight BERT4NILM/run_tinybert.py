@@ -1,8 +1,4 @@
-#!/usr/bin/env python
-"""
-Quick run script for TinyBERT NILM
-Run this to train and test TinyBERT quickly
-"""
+
 
 import torch
 import numpy as np
